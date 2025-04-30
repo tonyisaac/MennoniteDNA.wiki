@@ -1,7 +1,7 @@
 Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 
 ## Setup
-1. Go to [https://mennonitednacore.azurewebsites.net/ImportGedcom](https://mennonitednacore.azurewebsites.net/ImportGedcom){:target="_blank"}
+1. Go to https://mennonitednacore.azurewebsites.net/ImportGedcom
 1. Select Families from the dropdown.
 
 ## Create New
