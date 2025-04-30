@@ -6,7 +6,7 @@
 ## Create New
 1. Search for ID 1042154.
 1. Add New Individual.
-1. Being Editing.
+1. Bein Editing.
 1. Enter Name, Sex, Birth info.
 1. Save changes.
 1. Confirm all fields were saved.
