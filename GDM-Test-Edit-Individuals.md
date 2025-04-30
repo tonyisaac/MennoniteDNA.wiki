@@ -1,0 +1,17 @@
+# Test Edit Individuals
+
+## Setup
+1. Go to https://localhost:44340/ImportGedcom
+
+## Create New
+1. Search for ID 1042154
+1. Add New Individual
+1. Being Editing
+1. Enter Name, Sex, Birth info
+1. Save changes
+
+## Edit Existing
+1. Search for a person
+1. Change the name
+1. Change the birthplace and date
+1. Save changes
