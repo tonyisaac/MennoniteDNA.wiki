@@ -1,5 +1,3 @@
-# Test Edit Families
-
 ## Setup
 1. Go to https://localhost:44340/ImportGedcom
 1. Select Families from the dropdown.
