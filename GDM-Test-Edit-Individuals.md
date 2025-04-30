@@ -1,5 +1,3 @@
-# Test Edit Individuals
-
 ## Setup
 1. Go to https://localhost:44340/ImportGedcom
 
