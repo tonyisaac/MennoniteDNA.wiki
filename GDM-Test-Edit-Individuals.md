@@ -1,7 +1,7 @@
 Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 
 ## Setup
-1. Go to https://localhost:44340/ImportGedcom
+1. Go to https://mennonitednacore.azurewebsites.net/ImportGedcom
 
 ## Create New
 1. Search for ID 1042154.
