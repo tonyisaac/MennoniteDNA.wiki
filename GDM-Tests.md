@@ -6,5 +6,7 @@
 * [GDM Test Edit Places](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Test-Edit-Places)
 
 ## Merge or Delete GRANDMA Records
+(TBD)
 
 ## Merge a GEDCOM file
+(TBD)
