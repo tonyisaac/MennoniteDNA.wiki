@@ -4,7 +4,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Go to https://mennonitednacore.azurewebsites.net/ImportGedcom
 1. Select Families from the dropdown.
 
-## Create New
+## Create New Family
 1. Search for any Family.
 1. Add New Family.
 1. Bein Editing.
@@ -19,12 +19,14 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Confirm all fields were saved.
 1. Confirm that new GM number was created as a User Ref.
 
-## Edit Existing
+## Edit Existing Family
 1. Search for a family.
 1. Change the Date and Place of marriage.
 1. Save changes
 1. Confirm all changes were saved.
 
-## Add New Child.
+## Add New Child
+(TBD)
 
-## Change Spouse.
+## Change Spouse
+(TBD)
