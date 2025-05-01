@@ -29,6 +29,9 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Confirm that the new Parent Family includes the individual as a Child. **\*\*Not working\*\***
 1. Confirm that the old Parent Family no longer includes the individual as a Child. 
 
+## Change Parent Family to New Family
+(TBD)
+
 ## Add to Parent Family
 (TBD)
 
