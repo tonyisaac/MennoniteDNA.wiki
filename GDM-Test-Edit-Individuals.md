@@ -35,6 +35,9 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 ## Add to Parent Family
 (TBD)
 
+## Remove From Parent Family
+(TBD)
+
 ## Change Spouse Family
 1. Search for a person.
 1. Begin Editing.
@@ -49,4 +52,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 (TBD)
 
 ## Add to Spouse Family
+(TBD)
+
+## Remove from Spouse Family
 (TBD)
