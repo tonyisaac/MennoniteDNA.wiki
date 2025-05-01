@@ -26,7 +26,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Select a Parent Family.
 1. Save changes.
 1. Confirm that individual references the new Parent Family.
-1. Confirm that the new Parent Family includes the individual as a Child. **\*\*Not working\*\***
+1. Confirm that the new Parent Family includes the individual as a Child. **(Not working)**
 1. Confirm that the old Parent Family no longer includes the individual as a Child. 
 
 ## Change Parent Family to New Family
@@ -39,10 +39,10 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Search for a person.
 1. Begin Editing.
 1. Click Wife or Husband.
-1. Select a Spouse Family. **\*\*Doesn't show family details\*\***
+1. Select a Spouse Family. **(Doesn't show family details)**
 1. Save changes.
 1. Confirm that individual references the new Spouse Family.
-1. Confirm that the new Spouse Family includes the individual as a Spouse. **\*\*Not working\*\***
+1. Confirm that the new Spouse Family includes the individual as a Spouse. **(Not working)**
 1. Confirm that the old Spouse Family no longer includes the individual as a Spouse. 
 
 ## Change Spouse Family to New Family
