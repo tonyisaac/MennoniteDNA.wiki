@@ -3,7 +3,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 ## Setup
 1. Go to https://mennonitednacore.azurewebsites.net/ImportGedcom
 
-## Create New
+## Create New Individual
 1. Search for a person.
 1. Add New Individual.
 1. Bein Editing.
@@ -12,7 +12,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Confirm all fields were saved.
 1. Confirm that new GM number was created as a User Ref.
 
-## Edit Existing
+## Edit Existing Individual
 1. Search for a person.
 1. Change the name
 1. Change the birthplace and date
@@ -30,6 +30,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Confirm that the old Parent Family no longer includes the individual as a Child. 
 
 ## Add to Parent Family
+(TBD)
 
 ## Change Spouse Family
 1. Search for a person.
@@ -41,4 +42,8 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Confirm that the new Spouse Family includes the individual as a Spouse. **\*\*Not working\*\***
 1. Confirm that the old Spouse Family no longer includes the individual as a Spouse. 
 
+## Change Spouse Family to New Family
+(TBD)
+
 ## Add to Spouse Family
+(TBD)
