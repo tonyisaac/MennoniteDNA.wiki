@@ -28,5 +28,11 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 ## Add New Child
 (TBD)
 
+## Select New Child
+(TBD)
+
 ## Change Spouse
+(TBD)
+
+## Remove Spouse
 (TBD)
