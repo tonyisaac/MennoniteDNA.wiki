@@ -35,7 +35,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Search for a person.
 1. Begin Editing.
 1. Click Wife or Husband.
-1. Select a Spouse Family.
+1. Select a Spouse Family. **\*\*Doesn't show family details\*\***
 1. Save changes.
 1. Confirm that individual references the new Spouse Family.
 1. Confirm that the new Spouse Family includes the individual as a Spouse. **\*\*Not working\*\***
