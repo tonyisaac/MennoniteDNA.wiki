@@ -26,7 +26,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Select a Parent Family.
 1. Save changes.
 1. Confirm that individual references the new Parent Family.
-1. Confirm that the new Parent Family includes the individual as a Child. ****Not working****
+1. Confirm that the new Parent Family includes the individual as a Child. **\*\*Not working\*\***
 1. Confirm that the old Parent Family no longer includes the individual as a Child. 
 
 ## Add to Parent Family
