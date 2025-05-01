@@ -4,7 +4,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Go to https://mennonitednacore.azurewebsites.net/ImportGedcom
 
 ## Create New
-1. Search for ID 1042154.
+1. Search for a person.
 1. Add New Individual.
 1. Bein Editing.
 1. Enter Name, Sex, Birth info.
@@ -13,11 +13,21 @@ Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
 1. Confirm that new GM number was created as a User Ref.
 
 ## Edit Existing
-1. Search for a person
+1. Search for a person.
 1. Change the name
 1. Change the birthplace and date
 1. Save changes
 1. Confirm all changes were saved.
+
+## Change Parent Family
+1. Search for a person.
+1. Begin Editing.
+1. Click Parents.
+1. Select a Parent Family.
+1. Save changes.
+1. Confirm that individual references the new Parent Family.
+1. Confirm that the new Parent Family includes the individual as a Child. **Not working**
+1. Confirm that the old Parent Family no longer includes the individual as a Child. 
 
 ## Add to Parent Family
 
