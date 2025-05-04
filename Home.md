@@ -1,4 +1,4 @@
 Welcome to the MennoniteDNA wiki!
 
-## Tests
-* [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
+## GDM Tests
+* [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki)
